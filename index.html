@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2a24">
+<title>安東二營區 | Andong Camp No.2</title>
+<meta name="description" content="金門・安東二營區｜戰地文化 × 沉浸式歷史體驗">
+<meta property="og:title" content="安東二營區 | Andong Camp No.2">
+<meta property="og:description" content="金門・戰地文化 × 沉浸式歷史體驗">
+<style>
+  :root{
+    --ink:#141a17;
+    --paper:#f3efe6;
+    --olive:#3f5a45;
+    --gold:#b48a3c;
+    --muted:#6b7268;
+    --line:rgba(20,26,23,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.75;
+    letter-spacing:.01em;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:calc(28px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));
+  }
+  main{width:100%;max-width:640px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px}
+
+  .eyebrow{
+    font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;
+  }
+  h1{
+    font-size:clamp(1.9rem,8vw,2.7rem);
+    line-height:1.25;letter-spacing:.06em;font-weight:800;
+    margin-top:10px;
+  }
+  h1 small{display:block;font-size:.42em;letter-spacing:.2em;font-weight:600;color:var(--olive);margin-top:12px}
+  .rule{height:3px;width:64px;background:var(--gold);border-radius:2px;margin-top:20px}
+  .lede{font-size:1.02rem;color:#39413a;margin-top:20px;max-width:34em}
+
+  .status{
+    border:1px solid var(--line);
+    border-left:4px solid var(--olive);
+    background:rgba(255,255,255,.6);
+    border-radius:10px;
+    padding:18px 20px;
+  }
+  .status .tag{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    color:var(--olive);text-transform:uppercase;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(180,138,60,.18)}
+  .status p{margin-top:10px;font-size:.95rem;color:#3d4540}
+
+  dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:.92rem;border-top:1px solid var(--line);padding-top:22px}
+  dt{color:var(--muted);letter-spacing:.08em;white-space:nowrap}
+  dd{color:#232a26}
+  footer{
+    width:100%;max-width:640px;
+    margin-top:38px;padding-top:16px;border-top:1px solid var(--line);
+    font-size:.76rem;color:var(--muted);letter-spacing:.06em;
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --ink:#efece3;--paper:#121815;--olive:#8fae93;--gold:#cfa155;
+      --muted:#9aa39a;--line:rgba(239,236,227,.16);
+    }
+    .status{background:rgba(255,255,255,.04)}
+    .lede{color:#c9d1ca}
+    .status p{color:#bfc8c0}
+    dd{color:#dfe4de}
+  }
+</style>
+</head>
+<body>
+<main>
+  <!-- ============================================================
+       內容區｜之後換內容只改這一段（header 的 title/description 也一起改）
+       ============================================================ -->
+  <header>
+    <div class="eyebrow">Kinmen · Battlefield Heritage</div>
+    <h1>安東二營區<small>ANDONG CAMP NO.2</small></h1>
+    <div class="rule"></div>
+    <p class="lede">金門的戰地記憶，正在被重新整理成可以走進去的一段歷史。</p>
+  </header>
+
+  <section class="status" aria-live="polite">
+    <span class="tag"><span class="dot"></span>準備中 · Coming Soon</span>
+    <p>本頁內容建置中。若您是掃描 QR Code 前來，請稍後再訪，或留下聯絡方式由我們與您聯繫。</p>
+  </section>
+
+  <section aria-label="資訊">
+    <dl>
+      <dt>地點</dt><dd>金門縣 · 安東二營區</dd>
+      <dt>狀態</dt><dd>頁面架構已就緒，內容更新中</dd>
+      <dt>聯絡</dt><dd>請於現場洽詢工作人員</dd>
+    </dl>
+  </section>
+  <!-- ========================= 內容區結束 ========================= -->
+</main>
+
+<footer>
+  <span>© <span id="y">2026</span> 安東二營區</span>
+  <span>Andong Camp No.2</span>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
