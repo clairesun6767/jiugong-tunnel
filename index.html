@@ -3,116 +3,144 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1d2a24">
-<title>安東二營區 | Andong Camp No.2</title>
-<meta name="description" content="金門・安東二營區｜戰地文化 × 沉浸式歷史體驗">
-<meta property="og:title" content="安東二營區 | Andong Camp No.2">
-<meta property="og:description" content="金門・戰地文化 × 沉浸式歷史體驗">
+<meta name="theme-color" content="#12181c">
+<title>九宮坑道 解說展示 | 烈嶼・小金門</title>
+<meta name="description" content="九宮坑道（四維坑道）解說展示：烈嶼羅厝與九宮之間的水陸坑道，1965 年完工，全長約 750 公尺，可容納 52 艘小艇的地下碼頭。">
+<meta property="og:title" content="九宮坑道 解說展示">
+<meta property="og:description" content="烈嶼・小金門｜花崗岩中的水陸坑道，1965 年完工，全長約 750 公尺。">
+<meta property="og:type" content="website">
 <style>
   :root{
-    --ink:#141a17;
-    --paper:#f3efe6;
-    --olive:#3f5a45;
-    --gold:#b48a3c;
-    --muted:#6b7268;
-    --line:rgba(20,26,23,.14);
+    --ink:#eef1ef;
+    --bg:#12181c;
+    --bg2:#182027;
+    --rock:#8fa2a8;
+    --gold:#c9a24a;
+    --line:rgba(238,241,239,.14);
+    --muted:#93a0a4;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{
-    background:var(--paper);
+    background:radial-gradient(1200px 600px at 80% -10%, rgba(201,162,74,.10), transparent 60%), var(--bg);
     color:var(--ink);
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;
-    line-height:1.75;
-    letter-spacing:.01em;
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    padding:calc(28px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));
+    line-height:1.8;letter-spacing:.01em;
+    padding:calc(30px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+    display:flex;flex-direction:column;align-items:center;
   }
-  main{width:100%;max-width:640px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px}
+  main{width:100%;max-width:660px}
 
-  .eyebrow{
-    font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
-    color:var(--muted);font-weight:600;
-  }
-  h1{
-    font-size:clamp(1.9rem,8vw,2.7rem);
-    line-height:1.25;letter-spacing:.06em;font-weight:800;
-    margin-top:10px;
-  }
-  h1 small{display:block;font-size:.42em;letter-spacing:.2em;font-weight:600;color:var(--olive);margin-top:12px}
-  .rule{height:3px;width:64px;background:var(--gold);border-radius:2px;margin-top:20px}
-  .lede{font-size:1.02rem;color:#39413a;margin-top:20px;max-width:34em}
+  .eyebrow{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h1{font-size:clamp(1.85rem,7.6vw,2.6rem);line-height:1.3;letter-spacing:.08em;font-weight:800;margin-top:12px}
+  h1 small{display:block;font-size:.4em;letter-spacing:.22em;font-weight:600;color:var(--muted);margin-top:14px}
+  .lede{margin-top:20px;font-size:1rem;color:#c7d0d3;max-width:32em}
 
-  .status{
-    border:1px solid var(--line);
-    border-left:4px solid var(--olive);
-    background:rgba(255,255,255,.6);
-    border-radius:10px;
-    padding:18px 20px;
+  .stats{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:12px;
+    overflow:hidden;margin-top:28px;
   }
-  .status .tag{
-    display:inline-flex;align-items:center;gap:8px;
-    font-size:.78rem;font-weight:700;letter-spacing:.14em;
-    color:var(--olive);text-transform:uppercase;
-  }
-  .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(180,138,60,.18)}
-  .status p{margin-top:10px;font-size:.95rem;color:#3d4540}
+  .stat{background:var(--bg2);padding:16px 18px}
+  .stat b{display:block;font-size:1.32rem;letter-spacing:.04em;color:var(--gold);line-height:1.4}
+  .stat span{display:block;font-size:.76rem;color:var(--muted);letter-spacing:.12em;margin-top:4px}
 
-  dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:.92rem;border-top:1px solid var(--line);padding-top:22px}
-  dt{color:var(--muted);letter-spacing:.08em;white-space:nowrap}
-  dd{color:#232a26}
+  h2{
+    margin-top:42px;font-size:1.06rem;letter-spacing:.16em;font-weight:800;
+    padding-left:12px;border-left:3px solid var(--gold);line-height:1.4;
+  }
+  h2 em{font-style:normal;font-size:.68rem;letter-spacing:.2em;color:var(--muted);display:block;margin-top:4px;font-weight:600}
+  p{margin-top:14px;font-size:.95rem;color:#cfd7d9}
+  p + p{margin-top:10px}
+
+  .tl{margin-top:18px;list-style:none}
+  .tl li{position:relative;padding:0 0 16px 22px;font-size:.92rem;color:#cfd7d9}
+  .tl li:last-child{padding-bottom:0}
+  .tl li::before{content:"";position:absolute;left:2px;top:.66em;width:8px;height:8px;border-radius:50%;background:var(--rock)}
+  .tl li::after{content:"";position:absolute;left:5.5px;top:1.4em;bottom:0;width:1px;background:var(--line)}
+  .tl li:last-child::after{display:none}
+  .tl li b{color:var(--gold);letter-spacing:.06em;margin-right:10px}
+
+  table{width:100%;border-collapse:collapse;margin-top:16px;font-size:.9rem}
+  th,td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:5.6em;color:var(--muted);font-weight:600;letter-spacing:.08em;white-space:nowrap}
+  td{color:#dbe1e3}
+
+  .note{
+    margin-top:22px;border:1px solid rgba(201,162,74,.35);border-radius:10px;
+    background:rgba(201,162,74,.07);padding:15px 17px;font-size:.88rem;color:#e7ddc4;
+  }
+  .note b{color:var(--gold)}
+  .src{margin-top:34px;font-size:.76rem;color:var(--muted);line-height:1.9}
   footer{
-    width:100%;max-width:640px;
-    margin-top:38px;padding-top:16px;border-top:1px solid var(--line);
-    font-size:.76rem;color:var(--muted);letter-spacing:.06em;
+    margin-top:26px;padding-top:16px;border-top:1px solid var(--line);
     display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    font-size:.74rem;color:var(--muted);letter-spacing:.06em;
   }
-  @media (prefers-color-scheme:dark){
-    :root{
-      --ink:#efece3;--paper:#121815;--olive:#8fae93;--gold:#cfa155;
-      --muted:#9aa39a;--line:rgba(239,236,227,.16);
-    }
-    .status{background:rgba(255,255,255,.04)}
-    .lede{color:#c9d1ca}
-    .status p{color:#bfc8c0}
-    dd{color:#dfe4de}
+  @media (prefers-color-scheme:light){
+    :root{--ink:#14191b;--bg:#f4f1ea;--bg2:#fffdf8;--rock:#5d7278;--line:rgba(20,25,27,.14);--muted:#68766f;--gold:#9c7220}
+    body{background:radial-gradient(1200px 600px at 80% -10%, rgba(156,114,32,.12), transparent 60%), var(--bg)}
+    .lede,p{color:#3a4346}
+    .tl li,td{color:#2b3437}
+    .note{color:#5c4a1e}
   }
 </style>
 </head>
 <body>
 <main>
-  <!-- ============================================================
-       內容區｜之後換內容只改這一段（header 的 title/description 也一起改）
-       ============================================================ -->
+  <!-- =============================================================
+       內容區｜之後換內容只改這裡（<head> 的 title / description 一起改）
+       來源註記請保留出處，勿刪
+       ============================================================= -->
   <header>
-    <div class="eyebrow">Kinmen · Battlefield Heritage</div>
-    <h1>安東二營區<small>ANDONG CAMP NO.2</small></h1>
-    <div class="rule"></div>
-    <p class="lede">金門的戰地記憶，正在被重新整理成可以走進去的一段歷史。</p>
+    <div class="eyebrow">Lieyu · Kinmen · Interpretive Display</div>
+    <h1>九宮坑道 解說展示<small>JIUGONG TUNNEL · SIWEI TUNNEL</small></h1>
+    <p class="lede">花崗岩裡的一座地下碼頭。烈嶼（小金門）東南側，坑道由九宮碼頭穿透山體通往羅厝；戰時是小艇躲避砲火的掩體，今日是可以用雙腳走進去的軍事史現場。</p>
   </header>
 
-  <section class="status" aria-live="polite">
-    <span class="tag"><span class="dot"></span>準備中 · Coming Soon</span>
-    <p>本頁內容建置中。若您是掃描 QR Code 前來，請稍後再訪，或留下聯絡方式由我們與您聯繫。</p>
+  <section class="stats" aria-label="坑道數據">
+    <div class="stat"><b>1965</b><span>完工年份</span></div>
+    <div class="stat"><b>約 750 m</b><span>坑道總長</span></div>
+    <div class="stat"><b>12 × 7 m</b><span>主坑道 寬 × 高</span></div>
+    <div class="stat"><b>52 艘</b><span>小艇容納量</span></div>
   </section>
 
-  <section aria-label="資訊">
-    <dl>
-      <dt>地點</dt><dd>金門縣 · 安東二營區</dd>
-      <dt>狀態</dt><dd>頁面架構已就緒，內容更新中</dd>
-      <dt>聯絡</dt><dd>請於現場洽詢工作人員</dd>
-    </dl>
-  </section>
+  <h2>坑道概況<em>OVERVIEW</em></h2>
+  <p>九宮坑道又稱四維坑道，位於烈嶼東南方羅厝與九宮之間的海岸岬角，主體為堅硬的花崗岩。1960 年代因應戰備工事地下化，以簡易機具與人力開鑿，1965 年完工，與大金門的翟山坑道同屬戰時確保運補安全的地下化作戰設施。</p>
+  <p>坑道為雙丁字型水道，總長約 750 公尺，設 4 處出海口與 5 座聯結碼頭，可容納 52 艘小艇停泊；戰時供機械登陸艇（LCM）停靠掩蔽，是烈嶼運補體系的核心節點。</p>
+
+  <h2>沿革<em>TIMELINE</em></h2>
+  <ul class="tl">
+    <li><b>1960s</b>配合戰備地下化政策開鑿，由烈嶼守備部隊施作。</li>
+    <li><b>1965</b>坑道完工，海軍小艇部隊進駐使用。</li>
+    <li><b>1998</b>金防部撥交金門國家公園管理處，進行整修活化。</li>
+    <li><b>2001.12</b>正式對外開放參觀。</li>
+    <li><b>2012</b>原陸地人員坑道改建為烈嶼遊客中心。</li>
+  </ul>
+
+  <h2>參觀資訊<em>VISITOR INFO</em></h2>
+  <table>
+    <tr><th>位置</th><td>金門縣烈嶼鄉羅厝 5-5 號（九宮碼頭旁・烈嶼遊客中心）</td></tr>
+    <tr><th>開放</th><td>每日 08:30–17:00（農曆除夕休館）</td></tr>
+    <tr><th>門票</th><td>免費</td></tr>
+    <tr><th>建議</th><td>停留約 1 小時；坑道內涼爽、地面濕滑，請留意腳步</td></tr>
+  </table>
+
+  <div class="note">
+    <b>入內提醒</b>　坑道入口備有安全帽，參觀請全程配戴；坑道內禁止吸菸、嬉戲與戲水，並請勿讓幼童自行走動。
+  </div>
+
+  <h2>現場導覽<em>ON-SITE GUIDE</em></h2>
+  <p>烈嶼遊客中心提供定時解說（約 15 分鐘），時段以現場公告為準；坑道內設有蠟像與燈箱展示，重現開鑿與運補情景。最新開放狀況與步道管制訊息，以金門國家公園管理處公告為準。</p>
+
+  <p class="src">資料來源：金門縣烈嶼鄉公所「烈嶼旅遊網」、金門觀光旅遊網、內政部國家公園署金門國家公園管理處。</p>
   <!-- ========================= 內容區結束 ========================= -->
-</main>
 
-<footer>
-  <span>© <span id="y">2026</span> 安東二營區</span>
-  <span>Andong Camp No.2</span>
-</footer>
+  <footer>
+    <span>© <span id="y">2026</span> 九宮坑道 解說展示</span>
+    <span>烈嶼 · 小金門</span>
+  </footer>
+</main>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
